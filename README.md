@@ -16,6 +16,10 @@ Traffic forecasting systems in real-world deployments face three persistent chal
 Most existing approaches rely on fixed sensor graphs, limiting their ability to generalize beyond the training setup.
 This project introduces DeepStateGNN, a framework designed to address these limitations through a compact latent representation that decouples learning from the physical sensor topology.
 
+## Credits 
+
+The code structure is based on the great benchmark repository of [LargeST](https://github.com/liuxu77/LargeST). We thank the auhtors of the repository and the attached paper for their great work in making our research structured and comparable!
+
 ## Key Idea
 
 Instead of modeling traffic directly on a large and fixed sensor graph, we:
